@@ -12,4 +12,6 @@ I expect quite a few changes in the near future as I keep what works and throw a
 :)
 
 # References
-[gryte.github.io](https://gryte.github.io/)
+* [gryte.github.io](https://gryte.github.io/)
+* [what-is-github-pages](https://help.github.com/articles/what-is-github-pages/)
+* [jekyll](https://jekyllrb.com/)
